@@ -1,0 +1,16 @@
+"""
+Problema 11: Dados dos números enteros diferentes, devolver el número mayor.
+"""
+
+def main():
+    n1 = int(input("Numero 1: "))
+    n2 = int(input("Numero 2: "))
+    m = 0
+    if n1 > n2:
+        m = n1
+    if n2 > n1:
+        m = n2
+    print(f"\nMayor: {m}")
+
+if __name__ == "__main__":
+    main()

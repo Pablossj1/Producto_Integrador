@@ -1,0 +1,17 @@
+# Binarios y compilados
+java/bin/
+*.class
+csharp/bin/
+csharp/obj/
+*.exe
+*.pdb
+__pycache__/
+*.pyc
+
+# Archivos temporales y fotos locales
+fotos_cuaderno/
+fotos_recortadas/
+generators/
+*.json
+*.txt
+*.docx
